@@ -1,0 +1,25 @@
+@charset "utf-8";
+/* Poesia */
+.titulo{ background-color:#008600;
+color: aliceblue;
+text-align: center;}
+.verde {background-color: #008600;
+width: 5000px;
+height: 40px;}
+pre{text-align: center;
+font: 1em sans-serif;}
+h3{text-align: center;font: 1em sans-serif;}
+
+/* Vestibular */
+aside h1{background-color: #8a8a8a; color:aliceblue; height: 60px;padding-top: 25px;
+text-align:center;}
+h2{text-align:center;}
+article p{color: red; font-family: Arial, Helvetica, sans-serif; padding-left: 500px;}
+.azul{color: blue;}
+span{color: blue;}
+.iracema{ color: #8a8a8a; text-align: left; padding-left: 500px;}
+.vidassecas{color: red; text-align: start;}
+.vidas{ color: #8a8a8a; text-align: left;padding-left: 500px;}
+
+
+

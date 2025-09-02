@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model</title>
+</head>
+
+<body>
+    <header>
+        <h1><strong>Usando propriedades individuais de margem</strong></h1>
+        <div class="um">
+            <pre><strong>Este elemento div tem uma margem 
+de cima de 100px, direita de 150px,de baixo
+igual a 100px e da esquerda de 80px.</strong></pre>
+        </div>
+        <h2><strong>Usando propriedades individuais do padding</strong></h2>
+        <div class="dois">“Este elemento div tem um padding superior de 50px, padding direito de 30px, padding embaixo
+            de 50px e padding esquerdo de 80px.</div>
+    </header>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Asimovian&display=swap');
+
+        .um {
+            background-color: #add8e6;
+            margin: 100px 150px 100px 80px;
+            text-align: left;
+            font-size: larger;
+            border: solid 2px black;
+            width: 380px;
+            height: 70px;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        pre {
+            font-family: "Asimovian", sans-serif;
+            color: red;
+        }
+
+        .dois {
+            background-color: #add8e6;
+            margin: 50px 30px 50px 80px;
+            border: solid 2px black;
+            width: 1000px;
+            height: 70px;
+            text-align: center;
+            padding: 0px;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            font-size: 12px;
+        }
+    </style>
+</body>
+
+</html>
